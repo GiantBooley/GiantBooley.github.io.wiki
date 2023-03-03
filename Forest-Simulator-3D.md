@@ -9,7 +9,7 @@ Mobs are mobs.
 ### Sentry ###
 Sentries spawn from sentry barracks and cant die unless they touch a mimic. Sentries can step up everything under 3 blocks. They can also climb ladders.
 ### Mimic ###
-Mimics can mimic coins or gems. Mimics spawn about every 5000 blocks and you can tell if a coin is a mimic if its offcenter from the block.
+Mimics can mimic coins or gems. Mimics spawn about every 5000 blocks and you can tell if a coin is a mimic if its offcenter from the block. When you collect the fake coin or gem, it turns into a mimic after 2 seconds. They are 4 blocks tall and mimic your movements but dont move if you move towards them and turn back into a real coin or gem after 30 seconds.
 ### Leprechaun ###
 Leprechauns spawn when you touch a 4 leaf clover. 4 leaf clovers spawn about every 25000 blocks. When you touch a leprechaun, a rainbow spawns 100 blocks behind you and a pot of gold spawns at the end of the rainbow that contains from 50 to 100 coins.
 ### Possessed doll (coming in next update) ###
