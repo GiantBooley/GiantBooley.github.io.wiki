@@ -33,7 +33,7 @@ Feather boots are 120 coins and you fall slowly with them on.
 ### Stepping boots ###
 Stepping boots are 150 coins and with them on you can step up a full block. When you upgrade your step height with the obelisk, the step height is 2x with stepping boots.
 ### Magnet boots ###
-With magnet boots on, you automatically collect every coin that you jump over.
+With magnet boots on, you automatically collect every coin that you jump over. Magnet boots are 170 coins.
 ## Blocks ##
 Blocks are blocks.
 ### Air ###
