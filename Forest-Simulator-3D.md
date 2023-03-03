@@ -14,6 +14,8 @@ Mimics can mimic coins or gems. Mimics spawn about every 5000 blocks and you can
 Leprechauns spawn when you touch a 4 leaf clover. 4 leaf clovers spawn about every 25000 blocks. When you touch a leprechaun, a rainbow spawns 100 blocks behind you and a pot of gold spawns at the end of the rainbow that contains from 50 to 100 coins.
 ### Possessed doll (coming in next update) ###
 Possessed dolls spawn as unpossessed and are sitting down. When the clock strikes 12 am, they wake up and walk towards you. When a possessed doll catches you, you get possessed for 15 seconds. When you are possessed, you cant control your movements and the possessed doll controls your movement. Possessed dolls get unpossessed at morning and they spawn about every 3000 blocks.
+### Dybbuk ###
+Dybbuks go onto you if you open a dybbuk box and they collect every item you collect. They despwan after 20 seconds.
 ## Boots ##
 You can buy boots in the shop.
 ### Hondas ###
