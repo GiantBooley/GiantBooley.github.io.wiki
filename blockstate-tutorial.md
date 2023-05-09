@@ -76,12 +76,49 @@ commas mean and
     }
 }
 ```
-# errors
-## trailing comma (coral fan)
+## trailing comma error (dead bubble coral fan)
+x means x rotation
 ```
 {
     "variants": {
-        "face=floor"
+        "facing=up": {
+            "model": "block/dead_bubble_coral_fan"
+        },
+        "facing=down": {
+            "model": "block/dead_bubble_coral_fan",
+            "x": 180, <--------ERROR HERE
+        },
+        "facing=north": {
+            "model": "block/dead_bubble_coral_wall_fan"
+        },
+        "face=east": {
+            "model": "block/dead_bubble_coral_fan" <-------MISSING COMMA
+            "y": 90
+        },
+        "face=south": {
+            "model": "block/dead_bubble_coral_fan",
+            "y": 180
+        },
+        "face=west": {
+            "model": "block/dead_bubble_coral_fan",
+            "y": -90
+        }, <------------ERROR HERE
+    }
+}
+```
+## uvlock (oak stairs)
+when uvlock is set to true then the uv doesnt rotate with the block
+```
+{
+    "variants": {
+        "half=bottom,facing=north": {"model": "block/oak_stairs",           "uvlock": true},
+        "half=bottom,facing=east": {"model": "block/oak_stairs",  "y": 90,  "uvlock": true},
+        "half=bottom,facing=south": {"model": "block/oak_stairs", "y": 180, "uvlock": true},
+        "half=bottom,facing=west": {"model": "block/oak_stairs",  "y": -90, "uvlock": true},
+        "half=top,facing=north": {"model": "block/oak_stairs", "x": 180,           "uvlock": true},
+        "half=top,facing=east": {"model": "block/oak_stairs",  "x": 180, "y": 90,  "uvlock": true},
+        "half=top,facing=south": {"model": "block/oak_stairs", "x": 180, "y": 180, "uvlock": true},
+        "half=top,facing=west": {"model": "block/oak_stairs",  "x": 180, "y": -90, "uvlock": true}
     }
 }
 ```
